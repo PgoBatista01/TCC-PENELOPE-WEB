@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}Login | Penelope{% endblock %}
+
+{% block content %}
+<section class="container page-section">
+    <div class="section-heading">
+        <span class="eyebrow">Acesso</span>
+        <h1>Entrar na Penelope</h1>
+        <p>Use seu login ou e-mail para registrar avistamentos.</p>
+    </div>
+
+    <form method="post" class="form-card" novalidate>
+        <label for="login">Login ou e-mail</label>
+        <input id="login" name="login" type="text" required autocomplete="username">
+
+        <label for="senha">Senha</label>
+        <input id="senha" name="senha" type="password" required autocomplete="current-password">
+
+        <button type="submit" class="button-primary">Entrar</button>
+    </form>
+</section>
+{% endblock %}

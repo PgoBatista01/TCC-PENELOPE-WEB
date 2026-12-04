@@ -11,6 +11,7 @@ from flask import (
     session,
     jsonify
 )
+from werkzeug.security import check_password_hash
 from werkzeug.utils import secure_filename
 
 from controllers.api_imagens import buscar_imagens
@@ -28,6 +29,33 @@ from models.database import (
 
 
 def init_app(app):
+
+    @app.route("/login", methods=["GET", "POST"])
+    def login():
+        if request.method == "POST":
+            login_informado = request.form.get("login", "").strip()
+            senha = request.form.get("senha", "")
+            usuario = Usuario.query.filter(
+                db.or_(
+                    Usuario.usuario_login == login_informado,
+                    Usuario.usuario_email == login_informado,
+                )
+            ).first()
+
+            if usuario and check_password_hash(usuario.senha_hash, senha):
+                session["usuario_id"] = usuario.usuario_id
+                flash("Login realizado com sucesso!", "sucesso")
+                return redirect(url_for("home"))
+
+            flash("Login ou senha inválidos.", "erro")
+
+        return render_template("login.html")
+
+    @app.route("/logout")
+    def logout():
+        session.pop("usuario_id", None)
+        flash("Sessão encerrada.", "sucesso")
+        return redirect(url_for("home"))
 
     # Página inicial
     @app.route("/")
