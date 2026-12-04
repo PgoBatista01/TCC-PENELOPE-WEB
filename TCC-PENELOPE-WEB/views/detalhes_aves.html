@@ -76,6 +76,18 @@
 
             <h2>Fotografias</h2>
 
+            {% set imagens_catalogo = {
+                'Jacuguaçu': 'jacuguaçu.png',
+                'Jacupemba': 'jacupemba.png',
+                'Papagaio de cara roxa': 'papagaio_de_cara_roxa.png',
+                'Papagaio de peito roxo': 'papagaio_de_peito_roxo.png',
+                'Pixoxó': 'pixoxó.png',
+                'Tiê sangue': 'tie_sangue.png',
+                'Tucano': 'tucano_de_bico_verde.png.jpg',
+                'Tucano de bico verde': 'tucano_de_bico_verde.png.jpg',
+                'Tucanuçu': 'tucanucu.png'
+            } %}
+
             {% if imagens %}
 
                 <div class="cards aves-grid">
@@ -123,6 +135,23 @@
 
                     {% endfor %}
 
+                </div>
+
+            {% elif imagens_catalogo.get(passaro.nome_popular) %}
+
+                <div class="cards aves-grid">
+                    <article class="card">
+                        <div class="card-imagem">
+                            <img
+                                src="{{ url_for('static', filename='imgs/' ~ imagens_catalogo.get(passaro.nome_popular)) }}"
+                                alt="Fotografia de {{ passaro.nome_popular }}"
+                                loading="lazy"
+                            >
+                        </div>
+                        <div class="card-conteudo">
+                            <p>Imagem do catálogo Penelope.</p>
+                        </div>
+                    </article>
                 </div>
 
             {% else %}

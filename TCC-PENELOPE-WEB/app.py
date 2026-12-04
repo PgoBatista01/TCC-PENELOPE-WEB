@@ -2,6 +2,7 @@ import os
 
 from flask import Flask
 
+from controllers.api import api
 from controllers.routes import init_app
 from models.database import db
 
@@ -21,6 +22,7 @@ def create_app() -> Flask:
     )
 
     db.init_app(app)
+    app.register_blueprint(api)
     init_app(app)
     return app
 

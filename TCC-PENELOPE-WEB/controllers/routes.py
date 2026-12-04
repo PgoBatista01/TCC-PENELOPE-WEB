@@ -62,6 +62,10 @@ def init_app(app):
     def home():
         return render_template("index.html")
 
+    @app.route("/api")
+    def api_docs():
+        return render_template("api.html")
+
     # Catálogo de aves
     @app.route("/aves")
     def aves():

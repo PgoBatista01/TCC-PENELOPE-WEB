@@ -1274,3 +1274,176 @@ button:focus-visible {
     }
 
 }
+
+
+/* Imagens identificáveis e responsivas */
+.card-ave-imagem,
+.detalhes-bloco .card-imagem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+    padding: 12px;
+    overflow: hidden;
+    background: #edf3e9;
+}
+
+.card-ave-imagem img,
+.detalhes-bloco .card-imagem img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    object-position: center;
+}
+
+.avistamento-card .card-imagem img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #edf3e9;
+}
+
+.validacao-processo {
+    padding: 56px 0 10px;
+}
+
+.validacao-processo h2 {
+    margin-bottom: 10px;
+    color: var(--verde-escuro);
+}
+
+.validacao-processo-intro {
+    max-width: 760px;
+    margin-bottom: 26px;
+    color: var(--texto-suave);
+}
+
+.validacao-etapas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.validacao-etapa {
+    padding: 20px;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    background: var(--branco);
+    box-shadow: var(--sombra);
+}
+
+.validacao-etapa-numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    margin-bottom: 12px;
+    border-radius: 50%;
+    background: var(--verde);
+    color: var(--branco);
+    font-weight: 800;
+}
+
+.validacao-etapa h3 {
+    margin: 0 0 8px;
+    color: var(--verde-escuro);
+}
+
+.validacao-etapa p {
+    margin: 0;
+    color: var(--texto-suave);
+    font-size: 14px;
+}
+
+.validacao-checklist {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.validacao-checklist span {
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--verde-claro);
+    color: var(--verde-escuro);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.validacao-limite {
+    margin-top: 22px;
+    padding: 16px 18px;
+    border-left: 4px solid #c69028;
+    border-radius: 8px;
+    background: #fff8e8;
+    color: #6d531b;
+}
+
+.api-docs {
+    max-width: 980px;
+}
+
+.api-intro {
+    margin-bottom: 28px;
+}
+
+.api-endpoints {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.api-endpoint {
+    padding: 20px;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    background: var(--branco);
+    box-shadow: var(--sombra);
+}
+
+.api-method {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: var(--verde);
+    color: var(--branco);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.api-endpoint code,
+.api-example code {
+    overflow-wrap: anywhere;
+    color: var(--verde-escuro);
+}
+
+.api-endpoint p {
+    color: var(--texto-suave);
+}
+
+.api-example {
+    margin-top: 28px;
+}
+
+.api-example pre {
+    overflow-x: auto;
+    padding: 18px;
+    border-radius: 12px;
+    background: #17372b;
+}
+
+.api-example pre code {
+    color: #eaf4ec;
+}
+
+@media (max-width: 650px) {
+    .validacao-etapas,
+    .validacao-checklist,
+    .api-endpoints {
+        grid-template-columns: 1fr;
+    }
+}

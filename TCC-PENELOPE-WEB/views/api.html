@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}API Penelope | Documentação{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <span class="eyebrow">Integração</span>
+        <h1>API Penelope</h1>
+        <p>Consulte o catálogo, as imagens e os registros pendentes em JSON.</p>
+    </div>
+</section>
+
+<section class="container content-section api-docs">
+    <div class="api-intro">
+        <h2>Base da API</h2>
+        <p><code>/api/v1</code> é a versão pública atual. As respostas usam JSON e podem ser consumidas pelo site, pelo aplicativo mobile ou por ferramentas de pesquisa.</p>
+    </div>
+
+    <div class="api-endpoints">
+        <article class="api-endpoint"><span class="api-method">GET</span><code>/api/v1/health</code><p>Verifica se a API e o banco estão disponíveis.</p><a href="{{ url_for('api.health') }}" target="_blank" rel="noopener">Testar endpoint</a></article>
+        <article class="api-endpoint"><span class="api-method">GET</span><code>/api/v1/aves?q=jacutinga</code><p>Lista aves com busca e paginação.</p><a href="{{ url_for('api.listar_aves', q='jacutinga') }}" target="_blank" rel="noopener">Testar endpoint</a></article>
+        <article class="api-endpoint"><span class="api-method">GET</span><code>/api/v1/aves/&lt;id&gt;</code><p>Retorna a ficha completa, imagens e cantos de uma ave.</p></article>
+        <article class="api-endpoint"><span class="api-method">GET</span><code>/api/v1/imagens-aves?nome=tucano</code><p>Busca imagens externas na Wikimedia Commons com fonte e licença.</p><a href="{{ url_for('api.imagens_aves_api', nome='tucano') }}" target="_blank" rel="noopener">Testar endpoint</a></article>
+        <article class="api-endpoint"><span class="api-method">GET</span><code>/api/v1/avistamentos</code><p>Lista os registros de imagem disponíveis para revisão, identificados como pendentes.</p><a href="{{ url_for('api.listar_avistamentos_api') }}" target="_blank" rel="noopener">Testar endpoint</a></article>
+    </div>
+
+    <div class="api-example">
+        <h2>Exemplo de consumo</h2>
+        <pre><code>fetch('/api/v1/aves?per_page=12')
+  .then(resposta =&gt; resposta.json())
+  .then(resultado =&gt; console.log(resultado.dados));</code></pre>
+    </div>
+</section>
+{% endblock %}

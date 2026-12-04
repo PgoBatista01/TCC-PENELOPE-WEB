@@ -46,3 +46,19 @@ python -m compileall .
 python -m pip check
 python -c "from flask_sqlalchemy import SQLAlchemy; print('Flask-SQLAlchemy OK')"
 ```
+
+## API pública
+
+A API versionada está disponível em `/api/v1`:
+
+- `GET /api/v1/health` — verifica API e banco;
+- `GET /api/v1/aves?q=...&page=1&per_page=12` — catálogo paginado e pesquisável;
+- `GET /api/v1/aves/<id>` — ficha completa com imagens e cantos;
+- `GET /api/v1/imagens-aves?nome=...` — imagens externas com origem e licença;
+- `GET /api/v1/avistamentos` — registros de imagem disponíveis para revisão.
+
+A página `/api` apresenta exemplos de uso. A API pode ser consumida pelo site ou pelo aplicativo mobile.
+
+## Validação dos avistamentos
+
+O site documenta o fluxo apresentado na defesa: observar, registrar, validar e compartilhar. Na versão web atual, o envio exige sessão, espécie, foto e coordenadas dentro dos limites válidos; `/validacao` lista os registros pendentes e mostra a evidência enviada. A aprovação ou recusa ainda não é persistida, portanto os registros permanecem pendentes até essa funcionalidade ser implementada.

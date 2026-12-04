@@ -33,6 +33,55 @@
 </section>
 
 
+<!-- FLUXO DE VALIDAÇÃO BASEADO NA APRESENTAÇÃO -->
+<section class="validacao-processo">
+    <div class="container">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Da observação ao dado confiável</h2>
+        <p class="validacao-processo-intro">
+            A ciência cidadã complementa, mas não substitui, a validação técnica.
+            O fluxo abaixo separa sugestões, registros pendentes e informações confirmadas.
+        </p>
+
+        <div class="validacao-etapas">
+            <article class="validacao-etapa">
+                <span class="validacao-etapa-numero">1</span>
+                <h3>Observar</h3>
+                <p>Identificar a ave e localizar o registro no Vale do Ribeira.</p>
+            </article>
+            <article class="validacao-etapa">
+                <span class="validacao-etapa-numero">2</span>
+                <h3>Registrar</h3>
+                <p>Informar data, horário e localização aproximada, anexando as evidências disponíveis.</p>
+            </article>
+            <article class="validacao-etapa">
+                <span class="validacao-etapa-numero">3</span>
+                <h3>Validar</h3>
+                <p>Revisar a identificação, a qualidade da foto e a coerência das coordenadas.</p>
+            </article>
+            <article class="validacao-etapa">
+                <span class="validacao-etapa-numero">4</span>
+                <h3>Compartilhar</h3>
+                <p>Disponibilizar apenas registros aprovados, protegendo locais sensíveis.</p>
+            </article>
+        </div>
+
+        <div class="validacao-checklist" aria-label="Itens conferidos na validação">
+            <span>Espécie e identificação</span>
+            <span>Foto anexada</span>
+            <span>Coordenadas coerentes</span>
+            <span>Resultado pendente</span>
+        </div>
+
+        <div class="validacao-limite">
+            <strong>Limite atual da versão web:</strong>
+            o envio exige sessão, espécie, foto e coordenadas dentro dos limites válidos.
+            A fila em <code>/validacao</code> lista o registro para revisão, mas ainda não grava aprovação ou recusa.
+        </div>
+    </div>
+</section>
+
+
 <!-- LISTA DE REGISTROS -->
 <section class="container secao">
 
@@ -79,13 +128,24 @@
 
         <article class="card avistamento-card">
 
-            <!-- IMAGEM DO JACUGUAÇU -->
+            <!-- EVIDÊNCIA ENVIADA -->
             <div class="card-imagem">
-
-                <img
-                    src="{{ url_for('static', filename='imgs/jacuguaçu.png') }}"
-                    alt="Jacuguaçu"
-                >
+                {% if registro.avistamento_img_filepath %}
+                    {% set caminho = registro.avistamento_img_filepath.replace('\\', '/') %}
+                    {% if caminho.startswith('static/') %}
+                        {% set caminho = caminho[7:] %}
+                    {% endif %}
+                    <img
+                        src="{{ url_for('static', filename=caminho) }}"
+                        alt="Evidência enviada do avistamento"
+                        loading="lazy"
+                    >
+                {% else %}
+                    <div class="ave-imagem-vazia">
+                        <span class="icone-vazio" aria-hidden="true">📷</span>
+                        <p>Sem foto anexada</p>
+                    </div>
+                {% endif %}
 
             </div>
 
