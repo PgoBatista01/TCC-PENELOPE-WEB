@@ -53,7 +53,7 @@
 
                 <div class="detalhes-item">
                     <span>Envergadura</span>
-                    <strong>{{ passaro.envergadura_cm }} cm</strong>
+                    <strong>{{ passaro.envergadura_cm ~ ' cm' if passaro.envergadura_cm else 'Não informada' }}</strong>
                 </div>
 
                 <div class="detalhes-item">
@@ -69,6 +69,19 @@
                 {{ passaro.passaro_descricao }}
             </p>
 
+            {% if fontes_catalogo %}
+            <h3>Fontes consultadas</h3>
+            <ul class="fontes-catalogo">
+                {% for fonte in fontes_catalogo %}
+                <li>
+                    <a href="{{ fonte.url }}" target="_blank" rel="noopener noreferrer">
+                        {{ fonte.publisher }}
+                    </a>
+                </li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+
         </section>
 
         <!-- FOTOGRAFIAS -->
@@ -82,7 +95,6 @@
                 'Papagaio de cara roxa': 'papagaio_de_cara_roxa.png',
                 'Papagaio de peito roxo': 'papagaio_de_peito_roxo.png',
                 'Pixoxó': 'pixoxó.png',
-                'Tiê sangue': 'tie_sangue.png',
                 'Tucano': 'tucano_de_bico_verde.png.jpg',
                 'Tucano de bico verde': 'tucano_de_bico_verde.png.jpg',
                 'Tucanuçu': 'tucanucu.png'
@@ -101,12 +113,17 @@
                             {% if caminho.startswith('static/') %}
                                 {% set caminho = caminho[7:] %}
                             {% endif %}
+                            {% if caminho.startswith('http://') or caminho.startswith('https://') %}
+                                {% set url_imagem = caminho %}
+                            {% else %}
+                                {% set url_imagem = url_for('static', filename=caminho) %}
+                            {% endif %}
 
                             <article class="card">
 
                                 <img
                                     class="card-imagem"
-                                    src="{{ url_for('static', filename=caminho) }}"
+                                    src="{{ url_imagem }}"
                                     alt="Fotografia de {{ passaro.nome_popular }}"
                                     loading="lazy"
                                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
@@ -123,7 +140,7 @@
 
                                     <div class="card-conteudo">
                                         <p>
-                                            Fonte: {{ imagem.img_passaro_origin }}
+                                            Crédito e licença: {{ imagem.img_passaro_origin|urlize(target='_blank', rel='noopener noreferrer') }}
                                         </p>
                                     </div>
 
@@ -160,7 +177,7 @@
                     <span aria-hidden="true">🐦</span>
 
                     <p>
-                        Ainda não há fotografias cadastradas para esta ave.
+                        Ainda não há fotografia com licença de reutilização verificada para esta ave.
                     </p>
                 </div>
 

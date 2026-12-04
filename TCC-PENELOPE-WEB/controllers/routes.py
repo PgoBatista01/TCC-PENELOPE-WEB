@@ -15,6 +15,7 @@ from werkzeug.security import check_password_hash
 from werkzeug.utils import secure_filename
 
 from controllers.api_imagens import buscar_imagens
+from catalogo import fontes_por_binomio
 
 from models.database import (
     db,
@@ -89,7 +90,8 @@ def init_app(app):
         return render_template(
             "aves.html",
             aves=lista_aves,
-            pesquisa=pesquisa
+            pesquisa=pesquisa,
+            fontes_catalogo=fontes_por_binomio(),
         )
 
     # Cadastro de aves
@@ -125,8 +127,7 @@ def init_app(app):
                 nome_binomial,
                 familia,
                 estado,
-                descricao,
-                envergadura_texto
+                descricao
             ]):
                 flash(
                     "Preencha todos os campos obrigatórios.",
@@ -135,11 +136,8 @@ def init_app(app):
                 return redirect(url_for("cadastro_ave"))
 
             try:
-                envergadura = int(
-                    envergadura_texto.replace(",", ".")
-                )
-
-                if envergadura <= 0:
+                envergadura = int(envergadura_texto) if envergadura_texto else 0
+                if envergadura_texto and not 1 <= envergadura <= 1000:
                     raise ValueError
 
             except ValueError:
@@ -224,7 +222,7 @@ def init_app(app):
         endpoint="detalhes_aves"
     )
     def detalhes_aves(passaro_id):
-        passaro = Passaro.query.get_or_404(passaro_id)
+        passaro = db.get_or_404(Passaro, passaro_id)
 
         imagens = ImgPassaro.query.filter_by(
             passaro_id=passaro_id
@@ -239,7 +237,11 @@ def init_app(app):
             passaro=passaro,
             ave=passaro,
             imagens=imagens,
-            cantos=cantos
+            cantos=cantos,
+            fontes_catalogo=fontes_por_binomio().get(
+                passaro.nome_binomial,
+                [],
+            ),
         )
 
     # API externa de imagens
@@ -302,8 +304,8 @@ def init_app(app):
             try:
                 passaro_id = int(passaro_id)
 
-                passaro = Passaro.query.get(passaro_id)
-                usuario = Usuario.query.get(usuario_id)
+                passaro = db.session.get(Passaro, passaro_id)
+                usuario = db.session.get(Usuario, usuario_id)
 
                 if not passaro or not usuario:
                     flash(

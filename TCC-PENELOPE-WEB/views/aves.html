@@ -64,17 +64,30 @@
             'papagaio_de_cara_roxa': 'papagaio_de_cara_roxa.png',
             'papagaio_de_peito_roxo': 'papagaio_de_peito_roxo.png',
             'pixoxo': 'pixoxó.png',
-            'tie_sangue': 'tie_sangue.png',
             'tucano': 'tucano_de_bico_verde.png.jpg',
             'tucano_de_bico_verde': 'tucano_de_bico_verde.png.jpg',
             'tucanucu': 'tucanucu.png'
         } %}
 
         {% set arquivo = imagens_aves.get(nome) %}
+        {% set imagem_registrada = ave.imagens[0] if ave.imagens else none %}
 
         <article class="card-ave">
             <div class="card-ave-imagem">
-                {% if arquivo %}
+                {% if imagem_registrada %}
+                    {% set caminho = imagem_registrada.img_passaro_filepath %}
+                    {% if caminho.startswith('http://') or caminho.startswith('https://') %}
+                        {% set url_imagem = caminho %}
+                    {% else %}
+                        {% set caminho = caminho[7:] if caminho.startswith('static/') else caminho %}
+                        {% set url_imagem = url_for('static', filename=caminho) %}
+                    {% endif %}
+                <img
+                    src="{{ url_imagem }}"
+                    alt="Fotografia de {{ ave.nome_popular }}"
+                    loading="lazy"
+                >
+                {% elif arquivo %}
                 <img
                     src="{{ url_for('static', filename='imgs/' ~ arquivo) }}"
                     alt="Fotografia de {{ ave.nome_popular }}"
@@ -83,7 +96,7 @@
                 {% else %}
                 <img
                     src="{{ url_for('static', filename='imgs/penelope.png') }}"
-                    alt="Imagem ilustrativa do Penelope"
+                    alt="Identidade visual Penelope; não é uma fotografia de {{ ave.nome_popular }}"
                     loading="lazy"
                 >
                 {% endif %}
@@ -116,6 +129,12 @@
                 <p class="ave-descricao">
                     {{ ave.passaro_descricao|truncate(130) }}
                 </p>
+                {% endif %}
+
+                {% if imagem_registrada and imagem_registrada.img_passaro_origin %}
+                <small class="ave-credito" style="overflow-wrap: anywhere;">
+                    Crédito da foto: {{ imagem_registrada.img_passaro_origin|urlize(target='_blank', rel='noopener noreferrer') }}
+                </small>
                 {% endif %}
 
                 <a

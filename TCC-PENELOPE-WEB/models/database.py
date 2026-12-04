@@ -14,6 +14,7 @@ class Passaro(db.Model):
     passaro_familia = db.Column(db.String(50), nullable=False)
     estado_conservacao = db.Column(db.CHAR(2), nullable=False)
     passaro_descricao = db.Column(db.String(1000), nullable=False)
+    # A coluna legada é NOT NULL; zero significa medida não documentada.
     envergadura_cm = db.Column(db.Integer, nullable=False)
 
     cantos = db.relationship("Canto", back_populates="passaro")

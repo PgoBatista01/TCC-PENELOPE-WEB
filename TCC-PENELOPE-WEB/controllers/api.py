@@ -28,6 +28,8 @@ def _imagem_url(caminho):
     if not caminho:
         return None
     caminho = caminho.replace("\\", "/")
+    if caminho.startswith(("https://", "http://")):
+        return caminho
     if caminho.startswith("static/"):
         caminho = caminho[7:]
     return url_for("static", filename=caminho, _external=True)
@@ -55,7 +57,7 @@ def _ave_to_dict(ave, incluir_detalhes=False):
         "nome_cientifico": ave.nome_binomial,
         "familia": ave.passaro_familia,
         "estado_conservacao": ave.estado_conservacao,
-        "envergadura_cm": ave.envergadura_cm,
+        "envergadura_cm": ave.envergadura_cm or None,
         "imagem_principal": imagem_principal,
     }
     if incluir_detalhes:
@@ -148,7 +150,7 @@ def listar_aves():
 
 @api.get("/aves/<int:passaro_id>")
 def detalhes_ave_api(passaro_id):
-    ave = Passaro.query.get_or_404(passaro_id)
+    ave = db.get_or_404(Passaro, passaro_id)
     return jsonify(_ave_to_dict(ave, incluir_detalhes=True))
 
 

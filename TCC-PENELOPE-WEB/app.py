@@ -5,6 +5,7 @@ from flask import Flask
 from controllers.api import api
 from controllers.routes import init_app
 from models.database import db
+from catalogo import carregar_catalogo_no_banco
 
 
 def create_app() -> Flask:
@@ -33,5 +34,6 @@ app = create_app()
 if __name__ == "__main__":
     with app.app_context():
         db.create_all()
+        carregar_catalogo_no_banco()
 
     app.run(debug=os.getenv("FLASK_DEBUG", "1") == "1")

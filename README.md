@@ -28,6 +28,12 @@ python app.py
 
 A aplicação ficará disponível em `http://127.0.0.1:5000` e criará o banco `penelope.db` automaticamente.
 
+Ao iniciar `app.py`, o catálogo inclui automaticamente 12 fichas com identificação respaldada por fontes. A carga é idempotente: reiniciar a aplicação não duplica as espécies ou imagens. Três nomes da lista original — Jacuaçu, Gavião-de-penacho e Bico-de-pimenta — permanecem pendentes de desambiguação; não foram associados a uma espécie por suposição. Consulte [`docs/catalogo_pesquisa.json`](docs/catalogo_pesquisa.json) para o levantamento completo e [`TCC-PENELOPE-WEB/data/catalogo_aves.json`](TCC-PENELOPE-WEB/data/catalogo_aves.json) para os dados consumidos pela aplicação.
+
+Quando uma fonte consultada não informa envergadura, o campo não é estimado a partir do comprimento corporal: aparece como “Não informada” no site e `null` na API. As imagens são limitadas às que têm licença de reutilização verificada; atribuições, licenças e eventuais limitações estão em [`docs/creditos_imagens.md`](docs/creditos_imagens.md). A foto da Maria-leque-do-sudeste é carregada de uma URL externa; a do Pula-pula-ribeirinho está armazenada localmente.
+
+Para executar os testes automatizados na raiz do repositório, instale `requirements.txt` no ambiente e rode `python -m pytest -q -W error`. A suíte cobre saúde e respostas da API, carga idempotente, campos ausentes e validação de coordenadas.
+
 ## Configuração
 
 O banco padrão é SQLite. Para usar outro banco, defina `DATABASE_URL` antes de iniciar:
@@ -46,6 +52,17 @@ python -m compileall .
 python -m pip check
 python -c "from flask_sqlalchemy import SQLAlchemy; print('Flask-SQLAlchemy OK')"
 ```
+
+### Erro do Pylance: `Import "flask_sqlalchemy" could not be resolved`
+
+O pacote da dependência se chama `Flask-SQLAlchemy`, mas o nome usado no código é `flask_sqlalchemy`. No PowerShell, na raiz do repositório, instale-o no ambiente virtual do projeto e teste o mesmo interpretador:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -c "from flask_sqlalchemy import SQLAlchemy; print('Flask-SQLAlchemy OK')"
+```
+
+No VS Code, abra a pasta raiz do repositório e execute **Python: Select Interpreter**. Escolha `.venv\Scripts\python.exe` e depois use **Developer: Reload Window** para o Pylance reindexar o ambiente. Se o comando de teste passar, mas o aviso continuar, confira se o interpretador selecionado é o mesmo usado no comando.
 
 ## API pública
 

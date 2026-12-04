@@ -1,0 +1,877 @@
+{
+  "schema_version": 1,
+  "nota_medida": "null indica envergadura não confirmada; não usar comprimento corporal ou comprimento de asa como substituto.",
+  "species": [
+    {
+      "nome_popular": "Maria-leque-do-sudeste",
+      "nome_binomial": "Onychorhynchus swainsoni",
+      "nome_solicitado": "Maria-leque-do-sudeste",
+      "aliases": [],
+      "passaro_familia": "Onychorhynchidae",
+      "estado_conservacao": "VU",
+      "estado_conservacao_texto": "Vulnerável (VU), avaliação global publicada em 2018; avaliada em 7 de agosto de 2018.",
+      "passaro_descricao": "Ave endêmica do sudeste do Brasil, associada a florestas tropicais úmidas. Tem plumagem predominantemente marrom, bico e cauda longos; sua crista colorida costuma ficar achatada e, quando aberta, forma um leque vermelho com marcas escuras azuladas. Forrageia ativamente por insetos nos estratos médios da mata.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "eBird/Cornell Lab of Ornithology",
+          "url": "https://ebird.org/species/royfly5",
+          "supports": [
+            "Nome científico usado como espécie: Onychorhynchus swainsoni",
+            "Família Onychorhynchidae no tratamento taxonômico do eBird/Clements",
+            "Descrição, habitat e distribuição no sudeste do Brasil"
+          ]
+        },
+        {
+          "publisher": "IUCN Red List (avaliação por BirdLife International)",
+          "url": "https://www.iucnredlist.org/species/22699659/131326693",
+          "supports": [
+            "Categoria global Vulnerable (VU)",
+            "Data da avaliação: 7 de agosto de 2018; ano publicado: 2018",
+            "Nome científico Onychorhynchus swainsoni",
+            "Tratamento familiar Tityridae na página taxonômica da avaliação"
+          ]
+        },
+        {
+          "publisher": "Birds of the World / Cornell Lab of Ornithology",
+          "url": "https://birdsoftheworld.org/bow/species/royfly5/cur/appearance",
+          "supports": [
+            "Descrição da plumagem, crista, distribuição e habitat",
+            "Histórico taxonômico: antes tratada como subespécie de Onychorhynchus coronatus",
+            "Tratamento familiar Oxyruncidae nessa conta de espécie"
+          ]
+        },
+        {
+          "publisher": "WikiAves (página textual da espécie; nenhuma foto do site foi usada)",
+          "url": "https://www.wikiaves.com.br/wiki/maria-leque-do-sudeste",
+          "supports": [
+            "Nome comum português Maria-leque-do-sudeste e binômio Onychorhynchus swainsoni",
+            "Descrição de características da ave e distinção da maria-leque",
+            "A página informa comprimento corporal, não envergadura"
+          ]
+        },
+        {
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Onychorhynchus_swainsoni_-_Atlantic_Royal_Flycatcher_01.JPG",
+          "supports": [
+            "Identificação da fotografia como Maria-leque-do-sudeste",
+            "Autoria creditada a Hector Bottai",
+            "Licença explícita Creative Commons Attribution-Share Alike 3.0 Unported (CC BY-SA 3.0)"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Há divergência de classificação familiar entre fontes: eBird/Clements usa Onychorhynchidae; a avaliação IUCN de 2018 registra Tityridae; Birds of the World (2024) coloca a espécie em Oxyruncidae. O campo family segue aqui o tratamento do eBird/Clements, não uma resolução universal da disputa.",
+        "O nome científico atual consultado é Onychorhynchus swainsoni; a espécie foi anteriormente tratada como subespécie de O. coronatus, o que explica ocorrências do nome trinomial Onychorhynchus coronatus swainsoni em tratamentos antigos. Isso é diferença taxonômica de nível, não evidência de uma segunda espécie com o nome português exato solicitado.",
+        "Não encontrei fonte confiável que publique envergadura em centímetros. Comprimento total ou comprimento da asa não equivalem à envergadura; por isso o campo é null.",
+        "A maria-leque sem o qualificativo sudeste é uma espécie distinta, Onychorhynchus coronatus; o nome exato Maria-leque-do-sudeste corresponde a O. swainsoni nas fontes consultadas.",
+        "A fotografia indicada tem licença aberta explícita; ao reutilizá-la, é preciso cumprir as condições de atribuição e compartilhamento pela mesma licença descritas acima."
+      ],
+      "imagem": {
+        "caminho": "https://upload.wikimedia.org/wikipedia/commons/4/48/Onychorhynchus_swainsoni_-_Atlantic_Royal_Flycatcher_01.JPG",
+        "autor": "Hector Bottai",
+        "licenca": "CC BY-SA 3.0 Unported",
+        "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "fonte_url": "https://commons.wikimedia.org/wiki/File:Onychorhynchus_swainsoni_-_Atlantic_Royal_Flycatcher_01.JPG",
+        "alteracoes": "Nenhuma; arquivo original sem edição."
+      }
+    },
+    {
+      "nome_popular": "Araponga",
+      "nome_binomial": "Procnias nudicollis",
+      "nome_solicitado": "Araponga",
+      "aliases": [],
+      "passaro_familia": "Cotingidae",
+      "estado_conservacao": "NT",
+      "estado_conservacao_texto": "Quase ameaçada (Near Threatened, NT); avaliação global de 2020.",
+      "passaro_descricao": "O macho é branco, com a face e a garganta nuas de tom verde-azulado; a fêmea tem dorso verde-oliva, barriga rajada e cabeça marrom-acinzentada. Seu canto é metálico, explosivo e muito alto, e costuma cantar no alto da copa de florestas úmidas.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "IUCN Red List (avaliação de BirdLife International)",
+          "url": "https://www.iucnredlist.org/species/22700968/177705453",
+          "supports": [
+            "nome científico Procnias nudicollis na ficha da avaliação",
+            "família Cotingidae",
+            "categoria global Near Threatened (NT) e data/ano de avaliação: 22 de junho de 2020",
+            "habitat classificado como floresta"
+          ]
+        },
+        {
+          "publisher": "GBIF, com dados taxonômicos do Catalogue of Life",
+          "url": "https://www.gbif.org/taxon/4MNX6",
+          "supports": [
+            "Procnias nudicollis identificado como espécie aceita",
+            "nome vernáculo em português Araponga",
+            "registro de Ampelis nudicollis como nome original/sinônimo nomenclatural"
+          ]
+        },
+        {
+          "publisher": "eBird / Cornell Lab of Ornithology; texto de identificação fornecido pelo Merlin",
+          "url": "https://ebird.org/species/batbel1?siteLanguage=pt_BR",
+          "supports": [
+            "uso do nome comum araponga e classificação na família Cotingidae",
+            "descrição do aspecto do macho e da fêmea",
+            "descrição do canto e do comportamento na copa de florestas úmidas"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Envergadura: não encontrei dado em centímetros publicado por fonte confiável consultada; por isso o valor é null, sem estimativa.",
+        "Nome comum: as fontes consultadas associam o nome português exato Araponga a Procnias nudicollis. O eBird apresenta Araponga-do-nordeste separadamente como outra espécie (Procnias averano); não a tratei como correspondência do nome solicitado.",
+        "Nomenclatura: o GBIF registra Ampelis nudicollis como nome original/sinônimo; isso não contradiz o nome atualmente aceito Procnias nudicollis nem a família Cotingidae indicada pela IUCN.",
+        "Fotografia: não foi encontrada foto com licença explícita aplicável e crédito identificável que permita indicar uso seguro. Fotos exibidas em páginas de observação não foram consideradas reutilizáveis sem autorização; é necessário obter autorização do titular."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Coruja-preta",
+      "nome_binomial": "Strix huhula",
+      "nome_solicitado": "Coruja-preta",
+      "aliases": [],
+      "passaro_familia": "Strigidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (LC), global; avaliação de 12/06/2024, publicada em 2024.",
+      "passaro_descricao": "Coruja de porte médio, com plumagem barrada de preto e branco, máscara facial escura e bico e pés amarelo-alaranjados. Habita florestas úmidas sul-americanas, principalmente abaixo de 1.800 m.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "Integrated Taxonomic Information System (ITIS), referenciado à IOC World Bird List",
+          "url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1063256",
+          "supports": [
+            "Nome científico válido Strix huhula",
+            "Família Strigidae",
+            "Coruja-preta entre os nomes comuns em português",
+            "Ciccaba huhula listado como sinônimo taxonômico"
+          ]
+        },
+        {
+          "publisher": "Avibase – World Bird Database",
+          "url": "https://avibase.bsc-eoc.org/species.jsp?lang=EN&avibaseid=FE8F1390EB50E01A",
+          "supports": [
+            "Coruja-preta como nome comum em português brasileiro",
+            "Uso atual de Strix huhula e registro de combinações taxonômicas históricas, incluindo Ciccaba huhula"
+          ]
+        },
+        {
+          "publisher": "IUCN Red List; avaliação preparada pela BirdLife International",
+          "url": "https://www.iucnredlist.org/species/22689144/263994498",
+          "supports": [
+            "Categoria global Least Concern (LC), equivalente a Pouco Preocupante",
+            "Data da avaliação: 12 de junho de 2024; ano de publicação: 2024",
+            "Família Strigidae",
+            "Ficha publicada sob o nome Ciccaba huhula"
+          ]
+        },
+        {
+          "publisher": "Birds of the World, Cornell Lab of Ornithology",
+          "url": "https://birdsoftheworld.org/bow/species/bkbowl1/cur/introduction",
+          "supports": [
+            "Descrição: porte médio, plumagem barrada de preto e branco, máscara escura e bico e pés amarelo-alaranjados",
+            "Habitat em florestas úmidas, principalmente abaixo de 1.800 m"
+          ]
+        },
+        {
+          "publisher": "The Owl Pages",
+          "url": "https://www.owlpages.com/owls/species.php?s=1710",
+          "supports": [
+            "Publica comprimento da asa de 243–280 mm, uma medida distinta de envergadura; não fornece envergadura"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Há uma diferença de combinação genérica entre fontes: ITIS/IOC e Birds of the World usam Strix huhula, enquanto a avaliação IUCN 2024 está publicada como Ciccaba huhula; ITIS lista Ciccaba huhula como sinônimo de Strix huhula. Isso é uma divergência taxonômico-nominal, não evidência de uma segunda espécie correspondente ao nome comum solicitado.",
+        "Nas fontes consultadas, Coruja-preta corresponde a Strix huhula; não foi encontrada outra correspondência para o nome comum.",
+        "Não foi localizada envergadura documentada por fonte confiável. O valor de 243–280 mm encontrado em The Owl Pages é comprimento da asa, não envergadura; por isso wingspan_cm é null.",
+        "Nenhuma foto foi indicada porque não foi confirmada licença explícita aplicável com crédito identificável. Seria necessária autorização do detentor dos direitos para uso da fotografia."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Gralha-azul",
+      "nome_binomial": "Cyanocorax caeruleus",
+      "nome_solicitado": "Gralha-azul",
+      "aliases": [],
+      "passaro_familia": "Corvidae",
+      "estado_conservacao": "NT",
+      "estado_conservacao_texto": "Quase Ameaçada (NT); avaliação global realizada em 2022 e publicada em 2023.",
+      "passaro_descricao": "Gralha de corpo predominantemente azul-escuro, cabeça e garganta pretas e pequeno topete. Vive em florestas úmidas, especialmente nas florestas de araucária, cujas sementes são uma importante fonte de alimento; costuma ser vista em pequenos grupos barulhentos.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "eBird / Cornell Lab of Ornithology (texto de identificação fornecido pelo Merlin)",
+          "url": "https://ebird.org/species/azujay1?contentLanguage=pt_BR",
+          "supports": [
+            "Nome comum Gralha-azul e nome científico Cyanocorax caeruleus",
+            "Família Corvidae",
+            "Descrição, habitat, relação alimentar com sementes de araucária e comportamento em grupos"
+          ]
+        },
+        {
+          "publisher": "IUCN Red List; avaliação por BirdLife International",
+          "url": "https://www.iucnredlist.org/species/22705708/224361580",
+          "supports": [
+            "Status global Near Threatened (NT)",
+            "Data da avaliação: 29 de novembro de 2022; ano de publicação: 2023",
+            "Família Corvidae",
+            "Nome usado na página IUCN: Cyanocorax coeruleus"
+          ]
+        },
+        {
+          "publisher": "Birds of the World / Cornell Lab of Ornithology",
+          "url": "https://birdsoftheworld.org/bow/species/azujay1/cur/introduction",
+          "supports": [
+            "Nome científico Cyanocorax caeruleus e família Corvidae",
+            "Descrição do corpo azul e cabeça/pescoço pretos",
+            "Habitat em florestas do sudeste brasileiro e alimentação com frutos e sementes de Araucaria"
+          ]
+        },
+        {
+          "publisher": "BirdLife International DataZone",
+          "url": "https://datazone.birdlife.org/species/factsheet/azure-jay-cyanocorax-coeruleus",
+          "supports": [
+            "Nome adotado pela ficha: Cyanocorax coeruleus",
+            "A busca da ficha indexa nota taxonômica de que C. coeruleus (del Hoyo e Collar, 2016) era anteriormente listado como C. caeruleus"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Há uma divergência nominal/taxonômica entre fontes: IUCN/BirdLife usa Cyanocorax coeruleus, enquanto Cornell/eBird e Birds of the World usam Cyanocorax caeruleus. A ficha BirdLife relaciona a mudança ao tratamento taxonômico de del Hoyo e Collar (2016); o identificador IUCN 22705708 e o taxon eBird azujay1 correspondem à Gralha-azul, sem indicação de que o nome comum solicitado tenha múltiplas correspondências. Mantive C. caeruleus, conforme eBird/Cornell.",
+        "Não localizei fonte confiável que publique envergadura para a espécie; valor retornado como null. Fontes encontradas informam comprimento total, que não foi convertido em envergadura.",
+        "Não foi verificada fotografia com licença explícita aplicável e crédito identificável. É necessária autorização antes de usar uma imagem; nenhuma foto do WikiAves foi proposta ou utilizada."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "tiê-sangue",
+      "nome_binomial": "Ramphocelus bresilius",
+      "nome_solicitado": "Tiê-sangue",
+      "aliases": [],
+      "passaro_familia": "Thraupidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (Least Concern, LC), avaliação de 2024",
+      "passaro_descricao": "Tanágero de porte médio e bico robusto. O macho tem plumagem vermelho-escarlate, asas e cauda pretas e mandíbula inferior clara; a fêmea é mais parda, com ventre e uropígio em tons de canela. Ocorre no leste do Brasil e no extremo nordeste da Argentina.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "eBird / Cornell Lab of Ornithology (descrição Merlin) ",
+          "url": "https://ebird.org/species/bratan1?siteLanguage=pt_BR",
+          "supports": [
+            "nome comum tiê-sangue",
+            "nome científico Ramphocelus bresilius",
+            "família Thraupidae",
+            "descrição de tamanho, bico, plumagem dos sexos e habitat"
+          ]
+        },
+        {
+          "publisher": "IUCN Red List of Threatened Species",
+          "url": "https://www.iucnredlist.org/species/22722510/263312712",
+          "supports": [
+            "categoria global Least Concern (LC)",
+            "ano da avaliação mais recente: 2024"
+          ]
+        },
+        {
+          "publisher": "Birds of the World / Cornell Lab of Ornithology",
+          "url": "https://birdsoftheworld.org/bow/species/bratan1/cur/introduction?lang=pt_BR",
+          "supports": [
+            "descrição do macho e da fêmea",
+            "distribuição no leste do Brasil e extremo nordeste da Argentina"
+          ]
+        },
+        {
+          "publisher": "Avibase",
+          "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=99CA86E3CBEA0324",
+          "supports": [
+            "família Thraupidae",
+            "variação de tratamento nominal entre Ramphocelus bresilius e Ramphocelus bresilia em diferentes listas taxonômicas",
+            "correspondência do nome português tiê-sangue"
+          ]
+        },
+        {
+          "publisher": "BirdLife International DataZone",
+          "url": "https://datazone.birdlife.org/species/factsheet/brazilian-tanager-ramphocelus-bresilius",
+          "supports": [
+            "avaliação global de conservação da espécie"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Não encontrei fonte ornitológica confiável que publique envergadura em cm; o valor é null.",
+        "Há divergência taxonômico-nominal entre listas: eBird/Clements e a lista BirdLife usam Ramphocelus bresilius, enquanto o Avibase registra Ramphocelus bresilia na Avilist 2025/2026. Adoto bresilius, nome utilizado pelo eBird e pela página da IUCN citada; a divergência consultada é de tratamento/nome, não evidência de uma segunda espécie correspondente ao nome comum solicitado.",
+        "Não identifiquei foto com licença explícita aplicável e crédito verificável. Nenhuma foto do WikiAves foi usada ou indicada; uma foto requer autorização do titular dos direitos."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Tiê-preto",
+      "nome_binomial": "Tachyphonus coronatus",
+      "nome_solicitado": "Tiê-preto",
+      "aliases": [],
+      "passaro_familia": "Thraupidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (Least Concern, LC), avaliação global da IUCN de 2018 (avaliada em 09-08-2018).",
+      "passaro_descricao": "Habita bosques abertos e bordas de floresta, sendo visto sozinho ou em pequenos grupos. O macho é negro, tem uma mancha branca entre as escápulas e uma crista vermelha geralmente oculta, que ergue durante exibições; a fêmea é marrom-avermelhada, com cabeça cinzenta, garganta branca e partes inferiores cor de canela.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "Integrated Taxonomic Information System (ITIS); registro baseado, entre outras referências, no eBird/Clements Checklist",
+          "url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=563267&print_version=PRT&source=to_print",
+          "supports": [
+            "Nome científico válido Tachyphonus coronatus",
+            "Família Thraupidae",
+            "Nome português tiê-preto"
+          ]
+        },
+        {
+          "publisher": "IUCN Red List; avaliação por BirdLife International",
+          "url": "https://www.iucnredlist.org/species/22722397/132152780",
+          "supports": [
+            "Categoria global Least Concern (LC)",
+            "Ano de publicação e avaliação: 2018; data da avaliação: 09-08-2018",
+            "Família Thraupidae"
+          ]
+        },
+        {
+          "publisher": "Birds of the World, Cornell Lab of Ornithology; Steven L. Hilty, 2020",
+          "url": "https://birdsoftheworld.org/bow/species/ructan1/cur/introduction",
+          "supports": [
+            "Nome científico Tachyphonus coronatus e família Thraupidae",
+            "Uso de Tiê-Preto como nome comum em português",
+            "Descrição de plumagem do macho e da fêmea, comportamento em grupos e habitat de bosques abertos/bordas de floresta"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Não foi confirmada em fonte confiável uma medida de envergadura específica para esta espécie; por isso wingspan_cm é null.",
+        "Não foi encontrada uma fotografia com licença explícita aplicável e crédito identificável. É necessária autorização do titular antes de reutilizar qualquer foto.",
+        "Não foi identificado conflito taxonômico ou ambiguidade relevante do nome solicitado nas fontes consultadas. ITIS marca Tachyphonus coronatus como válido e registra Agelaius coronatus como sinônimo nomenclatural, não como espécie aceita alternativa."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Pica-pau-rei",
+      "nome_binomial": "Campephilus robustus",
+      "nome_solicitado": "Pica-pau-rei",
+      "aliases": [],
+      "passaro_familia": "Picidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (Least Concern, LC); avaliação global mais recente em 2024.",
+      "passaro_descricao": "Grande pica-pau de florestas úmidas, inclusive florestas com araucárias. Tem a cabeça vermelha, asas e cauda pretas e partes inferiores barradas; machos apresentam mancha branca junto às orelhas, enquanto fêmeas têm uma faixa branca semelhante a bigode.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "IUCN Red List; avaliação por BirdLife International",
+          "url": "https://www.iucnredlist.org/species/22681399/264060248",
+          "supports": [
+            "Nome científico Campephilus robustus",
+            "Família Picidae",
+            "Categoria global Least Concern (LC)",
+            "Data da avaliação global: 12 de junho de 2024; ano publicado 2024"
+          ]
+        },
+        {
+          "publisher": "BirdLife DataZone",
+          "url": "https://datazone.birdlife.org/species/factsheet/robust-woodpecker-campephilus-robustus",
+          "supports": [
+            "Nome científico Campephilus robustus e família Picidae",
+            "Categoria global Least Concern e ano da última avaliação: 2024"
+          ]
+        },
+        {
+          "publisher": "eBird/Cornell Lab of Ornithology; identificação fornecida pelo Merlin",
+          "url": "https://ebird.org/species/robwoo1?siteLanguage=pt_BR",
+          "supports": [
+            "Associa explicitamente o nome português pica-pau-rei a Campephilus robustus",
+            "Família Picidae",
+            "Descrição: floresta úmida e araucárias, plumagem e diferenças entre os sexos"
+          ]
+        },
+        {
+          "publisher": "Avibase – The World Bird Database",
+          "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=0C14127ECA9531D2",
+          "supports": [
+            "Nome comum Pica-pau-rei em português associado a Campephilus robustus",
+            "Classificação na família Picidae",
+            "Registra combinações científicas históricas/sinônimos do mesmo táxon"
+          ]
+        },
+        {
+          "publisher": "Birds of the World, Cornell Lab of Ornithology",
+          "url": "https://birdsoftheworld.org/bow/species/robwoo1/cur/introduction",
+          "supports": [
+            "Descrição de plumagem e preferência por florestas úmidas com árvores altas",
+            "Distribuição na Mata Atlântica do Brasil, Paraguai e nordeste da Argentina"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Não encontrei fonte confiável consultada que publique a envergadura em centímetros; não substituí por comprimento corporal ou comprimento da asa.",
+        "Não identifiquei conflito taxonômico sobre a espécie: eBird em português, Avibase, BirdLife e IUCN convergem em Campephilus robustus, Picidae. Avibase registra combinações científicas históricas como sinônimos nomenclaturais, não como identificação de outra espécie; nomes populares alternativos listados referem-se ao mesmo táxon.",
+        "Nenhuma foto foi indicada porque as páginas consultadas não apresentaram licença explícita que autorize reutilização. Imagens creditadas a fotógrafos não bastam para estabelecer permissão; é necessária autorização/licença aplicável do titular."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Pica-pau-de-banda-branca",
+      "nome_binomial": "Dryocopus lineatus",
+      "nome_solicitado": "Pica-pau-banda-branca",
+      "aliases": [
+        "Pica-pau-banda-branca"
+      ],
+      "passaro_familia": "Picidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (Least Concern; LC), avaliação global BirdLife/IUCN de 2025",
+      "passaro_descricao": "Pica-pau grande, predominantemente preto, com topete vermelho e faixas brancas nas laterais do pescoço e no dorso; ocorre em florestas e também em áreas arborizadas mais abertas.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "Avibase (taxonomia e nomes de aves; compila autoridades taxonômicas)",
+          "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=3CD8FECC",
+          "supports": [
+            "Nome científico Dryocopus lineatus e família Picidae",
+            "Nome comum em português do Brasil: pica-pau-de-banda-branca",
+            "Registro de que diversas listas taxonômicas reconhecem o conceito Dryocopus lineatus"
+          ]
+        },
+        {
+          "publisher": "eBird / Cornell Lab of Ornithology",
+          "url": "https://ebird.org/species/linwoo1/CR-G",
+          "supports": [
+            "Nome científico Dryocopus lineatus e família Picidae",
+            "Descrição: pica-pau grande com topete vermelho e faixas brancas no dorso; habita florestas tropicais e áreas abertas com árvores"
+          ]
+        },
+        {
+          "publisher": "BirdLife International / IUCN Red List",
+          "url": "https://datazone.birdlife.org/species/factsheet/lineated-woodpecker-hylatomus-lineatus",
+          "supports": [
+            "Status global Least Concern (LC), com última avaliação em 2025",
+            "Família Picidae",
+            "Nomenclatura alternativa Hylatomus lineatus na classificação HBW/BirdLife e nota de que a espécie era anteriormente colocada em Dryocopus",
+            "Distribuição inclui o Brasil"
+          ]
+        },
+        {
+          "publisher": "Aves Catarinenses / IDEIA",
+          "url": "http://www.avescatarinenses.com.br/animais/1-aves/176-pica-pau-banda-branca/181",
+          "supports": [
+            "Correspondência do nome português pica-pau-de-banda-branca com Dryocopus lineatus",
+            "Descrição de topete vermelho, faixas brancas e hábitos em florestas e áreas arborizadas",
+            "A página informa comprimento aproximado de 33 cm, que é comprimento corporal, não envergadura"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Há divergência taxonômica entre fontes: eBird/Avibase usam Dryocopus lineatus, enquanto BirdLife/IUCN, seguindo a classificação HBW/BirdLife, usa Hylatomus lineatus. O status informado é o da avaliação BirdLife/IUCN de Hylatomus lineatus de 2025; a diferença diz respeito ao tratamento taxonômico do gênero, não a uma segunda correspondência evidente para o nome comum solicitado.",
+        "Não encontrei envergadura publicada por fonte confiável consultada; o valor de cerca de 33 cm disponível na fonte brasileira é comprimento corporal, portanto wingspan_cm fica null.",
+        "Não foi identificada foto com licença explícita que autorize reutilização e crédito identificável. A página brasileira consultada credita fotografias, mas não declara licença de reutilização; é necessária autorização do titular antes de usar qualquer imagem."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Gaturamo-bandeira",
+      "nome_binomial": "Chlorophonia cyanea",
+      "nome_solicitado": "Gaturamo-bandeirinha",
+      "aliases": [
+        "Gaturamo-bandeirinha"
+      ],
+      "passaro_familia": "Fringillidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (LC), global; avaliada em 12 de junho de 2024 e publicada em 2024.",
+      "passaro_descricao": "Ave pequena e robusta. O macho é predominantemente verde-limão, com ventre amarelo, faixa azul na nuca e uropígio azul; a fêmea é mais apagada e tem o ventre mais esverdeado. Costuma ser observada em pares ou pequenos grupos, frequentemente em árvores com frutos.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "Comitê Brasileiro de Registros Ornitológicos (CBRO), Piacentini et al. 2015",
+          "url": "https://www.cbro.org.br/wp-content/uploads/2020/06/Piacentini-et-al-2015-RBO.pdf",
+          "supports": [
+            "Nome vernáculo brasileiro padronizado: gaturamo-bandeira",
+            "Associação do nome padronizado ao binômio Chlorophonia cyanea"
+          ]
+        },
+        {
+          "publisher": "IUCN Red List / BirdLife International",
+          "url": "https://www.iucnredlist.org/species/22722781/264322359",
+          "supports": [
+            "Nome científico Chlorophonia cyanea",
+            "Família Fringillidae",
+            "Categoria global Pouco Preocupante (Least Concern), avaliação datada de 12 de junho de 2024 e publicada em 2024"
+          ]
+        },
+        {
+          "publisher": "eBird / Cornell Lab of Ornithology",
+          "url": "https://ebird.org/species/blnchl1?siteLanguage=en",
+          "supports": [
+            "Família Fringillidae",
+            "Descrição da plumagem de macho e fêmea",
+            "Observação em pares ou pequenos bandos e associação com árvores frutificando"
+          ]
+        },
+        {
+          "publisher": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/gaturamo-bandeira",
+          "supports": [
+            "Registra gaturamo-bandeirinha entre os nomes populares de Chlorophonia cyanea; usado apenas para esclarecer a variante nominal, não como fonte de fotografias"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "A evidência consultada associa o nome solicitado Gaturamo-bandeirinha a Chlorophonia cyanea; o checklist do CBRO padroniza o nome vernáculo como gaturamo-bandeira. Trata-se de variação nominal, não de conflito taxonômico entre espécies nas fontes consultadas.",
+        "Não encontrei envergadura específica publicada por fonte confiável; fontes consultadas descrevem a espécie ou mencionam comprimento corporal, que não é envergadura, por isso o campo é null.",
+        "Não foi identificada fotografia com licença explícita aplicável e crédito verificável. Qualquer uso de foto requer autorização/licença confirmada diretamente com o titular; nenhuma foto do WikiAves foi proposta ou utilizada."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Saíra-sete-cores",
+      "nome_binomial": "Tangara seledon",
+      "nome_solicitado": "Saíra-sete-cores",
+      "aliases": [],
+      "passaro_familia": "Thraupidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (LC), avaliação global de 2024",
+      "passaro_descricao": "Saíra endêmica da Mata Atlântica, encontrada sobretudo no litoral brasileiro em florestas, bordas de mata e áreas arborizadas. É uma ave pequena, de plumagem muito colorida, com cabeça azul-turquesa e tons de verde e amarelo; costuma viver em grupos e consumir frutos e pequenos insetos.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "Integrated Taxonomic Information System (ITIS), com referência ao eBird/Clements Checklist",
+          "url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=563319",
+          "supports": [
+            "nome científico válido Tangara seledon",
+            "família Thraupidae",
+            "sinônimo taxonômico Tanagra seledon"
+          ]
+        },
+        {
+          "publisher": "Comitê Brasileiro de Registros Ornitológicos (CBRO), Lista das Aves do Brasil",
+          "url": "http://www.cbro.org.br/wp-content/uploads/2020/06/avesbrasil_2014jan1.pdf",
+          "supports": [
+            "nome português Saíra-sete-cores associado a Tangara seledon",
+            "distinção nominal de Tangara fastuosa como pintor-verdadeiro"
+          ]
+        },
+        {
+          "publisher": "IUCN Red List; avaliação por BirdLife International",
+          "url": "https://www.iucnredlist.org/species/22722827/264288812",
+          "supports": [
+            "categoria global Pouco Preocupante (Least Concern)",
+            "ano e data da avaliação mais recente: 2024, 12 de junho",
+            "família Thraupidae"
+          ]
+        },
+        {
+          "publisher": "ProBiodiversa Brasil",
+          "url": "https://www.probiodiversabrasil.org.br/que-especie-e-essa-tangara-seledon/",
+          "supports": [
+            "associação do nome saíra-sete-cores a Tangara seledon",
+            "descrição curta de cores, habitat, ocorrência, dieta e comportamento"
+          ]
+        },
+        {
+          "publisher": "WikiAves – Enciclopédia das Aves do Brasil",
+          "url": "https://www.wikiaves.com.br/wiki/saira-sete-cores",
+          "supports": [
+            "características visuais e descrição da plumagem de Tangara seledon",
+            "comprimento e massa publicados, não envergadura"
+          ]
+        },
+        {
+          "publisher": "WikiAves – Enciclopédia das Aves do Brasil",
+          "url": "https://www.wikiaves.com.br/wiki/saira-pintor",
+          "supports": [
+            "Tangara fastuosa também é chamada regionalmente de saíra-sete-cores-do-nordeste e sete-cores, indicando possível uso coloquial sobreposto"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "A envergadura em centímetros foi deixada como null: não localizei uma fonte ornitológica confiável que publicasse essa medida para a espécie; comprimento corporal não é envergadura.",
+        "O CBRO atribui o nome exato Saíra-sete-cores a Tangara seledon; WikiAves registra que Tangara fastuosa, cujo nome no CBRO é pintor-verdadeiro, também recebe regionalmente a denominação saíra-sete-cores-do-nordeste e o nome sete-cores. Isso sugere possível confusão no uso regional, mas não altera a correspondência nominal listada pelo CBRO.",
+        "Nenhuma fotografia com licença explícita aplicável e crédito identificável foi selecionada. É necessária autorização do titular antes de usar fotografia; não foram propostas fotos do WikiAves."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Sabiá-una",
+      "nome_binomial": "Turdus flavipes",
+      "nome_solicitado": "Sabiá-una",
+      "aliases": [],
+      "passaro_familia": "Turdidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (Least Concern, LC); avaliação global publicada em 2018, avaliada em 9 de agosto de 2018.",
+      "passaro_descricao": "Tordo de distribuição descontínua, encontrado em florestas úmidas e matas secundárias. O macho é predominantemente negro a cinza-ardósia, com bico, pernas e anel ocular amarelos; a fêmea é parda, geralmente com partes inferiores mais claras e marcas amarelas nas pernas e ao redor dos olhos.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "Integrated Taxonomic Information System (ITIS)",
+          "url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=916158",
+          "supports": [
+            "nome científico válido Turdus flavipes",
+            "família Turdidae",
+            "correspondência do nome comum português sabiá-una",
+            "sinônimos taxonômicos Platycichla flavipes e Turdus carbonarius"
+          ]
+        },
+        {
+          "publisher": "IUCN Red List of Threatened Species / BirdLife International",
+          "url": "https://www.iucnredlist.org/species/22708676/132074409",
+          "supports": [
+            "categoria global Least Concern (LC)",
+            "ano de publicação 2018 e data de avaliação 9 de agosto de 2018",
+            "família Turdidae",
+            "ocorrência no Brasil",
+            "habitat florestal"
+          ]
+        },
+        {
+          "publisher": "Birds of the World / Cornell Lab of Ornithology",
+          "url": "https://birdsoftheworld.org/bow/species/yelthr1/cur/introduction",
+          "supports": [
+            "descrição da plumagem do macho e da fêmea",
+            "preferência por floresta úmida e mata secundária",
+            "distribuição descontínua que inclui a Mata Atlântica brasileira"
+          ]
+        },
+        {
+          "publisher": "eBird / Cornell Lab of Ornithology",
+          "url": "https://ebird.org/species/yelthr1",
+          "supports": [
+            "descrição de identificação: coloração dos sexos, bico, pernas e anel ocular",
+            "distribuição descontínua da Colômbia ao sudeste do Brasil",
+            "ocorrência em florestas, bordas e jardins"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "A envergadura em centímetros não foi localizada em fonte confiável consultada; por isso o campo é null, sem estimativa a partir de comprimento corporal.",
+        "O ITIS trata Platycichla flavipes e Turdus carbonarius como sinônimos de Turdus flavipes; trata-se de diferença taxonômica/nominal, não de evidência de que Sabiá-una corresponda a outra espécie. Avibase também lista nomes populares alternativos em português para este mesmo táxon. Não foi identificada correspondência concorrente para o nome exato Sabiá-una nas fontes consultadas.",
+        "Nenhuma foto foi indicada: embora existam imagens identificadas em páginas consultadas, não foi confirmada licença explícita de reutilização com crédito apropriado. É necessário obter autorização do titular dos direitos antes de usar uma fotografia."
+      ],
+      "imagem": null
+    },
+    {
+      "nome_popular": "Pula-pula-ribeirinho",
+      "nome_binomial": "Myiothlypis rivularis",
+      "nome_solicitado": "Pula-pula-ribeirinho",
+      "aliases": [],
+      "passaro_familia": "Parulidae",
+      "estado_conservacao": "LC",
+      "estado_conservacao_texto": "Pouco Preocupante (LC), avaliação global IUCN/BirdLife de 2024; avaliada em 12 de junho de 2024.",
+      "passaro_descricao": "Pequena ave de matas úmidas, com dorso cinza-oliváceo, coroa cinza margeada de preto, sobrancelha branca e partes inferiores pardacentas. Vive junto a córregos e rios, saltitando enquanto procura pequenos artrópodes; casais mantêm e defendem territórios durante todo o ano.",
+      "envergadura_cm": null,
+      "fontes": [
+        {
+          "publisher": "IUCN Red List / BirdLife International",
+          "url": "https://www.iucnredlist.org/species/103799599/264311946",
+          "supports": [
+            "nome científico Myiothlypis rivularis e família Parulidae",
+            "categoria global Pouco Preocupante (Least Concern), avaliação global publicada em 2024 e data da avaliação de 12/06/2024"
+          ]
+        },
+        {
+          "publisher": "BirdLife International DataZone",
+          "url": "https://datazone.birdlife.org/species/factsheet/southern-riverbank-warbler-myiothlypis-rivularis",
+          "supports": [
+            "categoria IUCN global LC em 2024 e justificativa da categoria",
+            "nota taxonômica sobre a antiga inclusão de M. mesoleuca e o uso histórico de Phaeothlypis"
+          ]
+        },
+        {
+          "publisher": "Avibase / Bird Studies Canada",
+          "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=A80CFACA",
+          "supports": [
+            "conceito taxonômico atual Myiothlypis rivularis e família Parulidae",
+            "nome em português do Brasil: pula-pula-ribeirinho/pula-pula-da-guiana",
+            "registros de nomes e conceitos taxonômicos históricos"
+          ]
+        },
+        {
+          "publisher": "Projeto Aves / Pick-upau",
+          "url": "https://pick-upau.org.br/projeto_aves/especies/2019.08.15_ong-materia-pula-pula-ribeirinho/materia-projeto-ave-pula-pula-ribeirinho-new.htm",
+          "supports": [
+            "identificação brasileira Pula-pula-ribeirinho (Myiothlypis rivularis), família Parulidae",
+            "descrição da plumagem, habitat junto a córregos florestados e comportamento de saltitar junto à água"
+          ]
+        },
+        {
+          "publisher": "Ciência UFPR, Universidade Federal do Paraná",
+          "url": "https://ciencia.ufpr.br/o-que-o-pula-pula-ribeirinho-revela-sobre-animais-territorialistas/",
+          "supports": [
+            "uso brasileiro do nome pula-pula-ribeirinho para Myiothlypis rivularis",
+            "alimentação de pequenos artrópodes, vida junto a rios e lagos, e defesa territorial por casais ao longo do ano"
+          ]
+        }
+      ],
+      "observacoes_taxonomicas": [
+        "Não encontrei fonte ornitológica confiável que publique envergadura em centímetros; por isso o campo é null. Valores vistos em fontes secundárias não foram verificados em fonte confiável.",
+        "Avibase registra 'pula-pula-da-guiana' como nome alternativo brasileiro para Myiothlypis rivularis. A distinção atual de BirdLife/IUCN reconhece também Myiothlypis mesoleuca como táxon separado; a antiga classificação por vezes agrupava essas formas sob Phaeothlypis rivularis, o que pode causar conflito em fontes antigas. Para o nome solicitado, as fontes brasileiras e Avibase indicam M. rivularis.",
+        "Nenhuma fotografia com licença explícita aplicável e crédito identificável foi selecionada. As fotos de registros de usuários do WikiAves não foram propostas nem reutilizadas; é necessária autorização específica do fotógrafo antes de usar qualquer imagem."
+      ],
+      "imagem": {
+        "caminho": "imgs/pula-pula-ribeirinho.jpg",
+        "autor": "Dario Sanches",
+        "licenca": "CC BY-SA 2.0",
+        "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "fonte_url": "https://commons.wikimedia.org/wiki/File:Phaeothlypis_rivularis_-Vale_do_Ribeira,_Registro,_Sao_Paulo,_Brasil-8.jpg",
+        "alteracoes": "Nenhuma; arquivo original sem edição."
+      }
+    }
+  ],
+  "pendencias": [
+    {
+      "nome_solicitado": "Jacuaçu",
+      "status": "aguardando_desambiguacao",
+      "descricao_pesquisa": "Não atribuída a uma única espécie: fontes brasileiras usam Jacuaçu para Penelope obscura, enquanto Avibase também registra Jacuaçu como nome em português brasileiro para Penelope jacquacu. Sem desambiguação, não é seguro atribuir uma descrição biológica a uma delas.",
+      "opcoes_e_fontes": [
+        {
+          "publisher": "GBIF / Catalogue of Life",
+          "supports": [
+            "Penelope obscura é um nome taxonômico aceito nesta base",
+            "Jacuaçu aparece entre os nomes vernáculos portugueses de Penelope obscura",
+            "a página vincula Penelope obscura à categoria global IUCN Least Concern"
+          ],
+          "url": "https://www.gbif.org/taxon/76GQF"
+        },
+        {
+          "publisher": "IUCN Red List; avaliação por BirdLife International",
+          "supports": [
+            "família Cracidae de Penelope obscura",
+            "status global Least Concern para Penelope obscura",
+            "ano e data da avaliação: 2024, avaliada em 12 de junho de 2024"
+          ],
+          "url": "https://www.iucnredlist.org/details/22678389/0"
+        },
+        {
+          "publisher": "Instituto Rã-bugio para Conservação da Biodiversidade",
+          "supports": [
+            "uso brasileiro do nome Jacuaçu para Penelope obscura",
+            "família Cracidae para Penelope obscura",
+            "descrição, habitat florestal e alimentação de Penelope obscura",
+            "comprimento aproximado de 73 cm, explicitamente comprimento corporal e não envergadura"
+          ],
+          "url": "https://www.ra-bugio.org.br/ver_especie.php?id=103"
+        },
+        {
+          "publisher": "Avibase - The World Bird Database",
+          "supports": [
+            "Penelope obscura classificada na família Cracidae",
+            "nome português jacuguaçu para Penelope obscura"
+          ],
+          "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=BF379105420C8F64"
+        },
+        {
+          "publisher": "Avibase - The World Bird Database",
+          "supports": [
+            "Penelope jacquacu é uma espécie distinta da família Cracidae",
+            "Avibase registra Jacuaçu entre os nomes comuns em português brasileiro de Penelope jacquacu",
+            "distribuição de Penelope jacquacu inclui áreas brasileiras"
+          ],
+          "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=1D1EDAF0EE6355AD"
+        }
+      ],
+      "observacoes": [
+        "Ambiguidade nominal: GBIF/Catalogue of Life associa Jacuaçu a Penelope obscura, e Avibase também registra Jacuaçu como nome em português brasileiro para Penelope jacquacu (jacu-de-Spix). A fonte brasileira Rã-bugio usa Jacuaçu para P. obscura, mas não elimina a segunda correspondência. Trata-se de sobreposição de nomes vernáculos, não de conflito sobre o nome científico aceito; por isso científico, nome comum aceito e status IUCN não foram atribuídos a uma espécie escolhida.",
+        "Nenhuma fonte ornitológica confiável consultada publicou envergadura em centímetros; 73 cm na fonte Rã-bugio é comprimento corporal, não envergadura, portanto wingspan_cm é null.",
+        "Não foi indicada foto: não foi verificada licença explícita aplicável e autoria identificável para uma imagem utilizável. É necessária autorização do titular dos direitos antes de usar fotografia."
+      ]
+    },
+    {
+      "nome_solicitado": "Gavião-de-penacho",
+      "status": "aguardando_desambiguacao",
+      "descricao_pesquisa": "O nome comum não permite determinar uma única espécie: fontes o usam tanto para Spizaetus ornatus, águia florestal de crista longa e ventre barrado, quanto para Harpia harpyja. Sem desambiguação, não atribuo uma descrição específica a apenas uma delas.",
+      "opcoes_e_fontes": [
+        {
+          "publisher": "eBird / Cornell Lab of Ornithology (texto de identificação fornecido pelo Merlin)",
+          "supports": [
+            "correspondência do nome gavião-de-penacho com Spizaetus ornatus",
+            "família Accipitridae",
+            "características descritivas de Spizaetus ornatus"
+          ],
+          "url": "https://ebird.org/species/orheag1?contentLanguage=pt_BR"
+        },
+        {
+          "publisher": "IUCN Red List; avaliação de BirdLife International",
+          "supports": [
+            "nome científico Spizaetus ornatus",
+            "família Accipitridae",
+            "categoria global Near Threatened (NT)",
+            "data de avaliação 23/11/2021 e publicação em 2022"
+          ],
+          "url": "https://www.iucnredlist.org/species/22696197/211084620"
+        },
+        {
+          "publisher": "Projeto Harpia",
+          "supports": [
+            "uso do nome gavião-de-penacho para Spizaetus ornatus",
+            "envergadura de 140 cm declarada para Spizaetus ornatus",
+            "descrição de plumagem e comportamento de caça de Spizaetus ornatus"
+          ],
+          "url": "https://www.projetoharpia.org/post/o-belissimo-gavi%C3%A3o-de-penacho"
+        },
+        {
+          "publisher": "WikiAves — página textual da espécie",
+          "supports": [
+            "uso de gavião-de-penacho como nome alternativo de Harpia harpyja, distinto de Spizaetus ornatus"
+          ],
+          "url": "https://www.wikiaves.com.br/wiki/gaviao-real"
+        },
+        {
+          "publisher": "IUCN Red List; avaliação de BirdLife International",
+          "supports": [
+            "nome científico Harpia harpyja",
+            "família Accipitridae",
+            "categoria global Vulnerable (VU)",
+            "data de avaliação 06/08/2021 e publicação em 2021"
+          ],
+          "url": "https://www.iucnredlist.org/species/22695998/197957213"
+        }
+      ],
+      "observacoes": [
+        "O nome comum exato tem pelo menos duas correspondências documentadas: Spizaetus ornatus (eBird/Projeto Harpia) e Harpia harpyja (WikiAves). Não escolhi uma espécie nem atribuí a ela um único status, envergadura ou descrição sem informação desambiguadora.",
+        "A envergadura de 140 cm está publicada pelo Projeto Harpia para Spizaetus ornatus, mas não pode ser atribuída com segurança ao nome solicitado enquanto a identidade permanecer ambígua; por isso wingspan_cm é null.",
+        "Não foi identificada fotografia com licença explícita aplicável e crédito verificável. Nenhuma foto do WikiAves foi proposta; qualquer uso de fotografia requer autorização do titular."
+      ]
+    },
+    {
+      "nome_solicitado": "Bico-de-pimenta",
+      "status": "aguardando_desambiguacao",
+      "descricao_pesquisa": "O nome popular Bico-de-pimenta aparece associado a mais de uma espécie brasileira nas fontes consultadas; sem desambiguação, não é seguro atribuir-lhe uma descrição de espécie única.",
+      "opcoes_e_fontes": [
+        {
+          "publisher": "Avibase — World Bird Database",
+          "supports": [
+            "Associa o nome português brasileiro bico-de-pimenta a Saltator fuliginosus; família Thraupidae e conceito taxonômico atual para esse candidato."
+          ],
+          "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=147674326F067A84"
+        },
+        {
+          "publisher": "WikiAves — A Enciclopédia das Aves do Brasil",
+          "supports": [
+            "Afirma que Saltatricula atricollis, chamada batuqueiro, também é conhecida como bico-de-pimenta; indica família Thraupidae e informa que já foi tratada como Saltator atricollis."
+          ],
+          "url": "https://www.wikiaves.com.br/wiki/batuqueiro"
+        },
+        {
+          "publisher": "Avibase — World Bird Database",
+          "supports": [
+            "Reconhece Saltatricula atricollis como conceito taxonômico atual separado, da família Thraupidae; lista batuqueiro como nome em português brasileiro e registra classificações históricas no gênero Saltator."
+          ],
+          "url": "https://avibase.bsc-eoc.org/species.jsp?lang=EN&avibaseid=A291AF068A7458E1"
+        },
+        {
+          "publisher": "IUCN Red List of Threatened Species; avaliação por BirdLife International",
+          "supports": [
+            "Para Saltator fuliginosus especificamente, registra categoria global Least Concern (Pouco Preocupante), avaliação de 9 de agosto de 2018, publicada em 2018; não resolve a qual espécie o pedido ambíguo se refere."
+          ],
+          "url": "https://www.iucnredlist.org/species/22723858/132169557"
+        }
+      ],
+      "observacoes": [
+        "O nome comum é ambíguo: Avibase associa Bico-de-pimenta (português do Brasil) a Saltator fuliginosus, enquanto WikiAves diz que Saltatricula atricollis também é conhecida por esse nome. São duas espécies distintas aceitas, não sinônimos entre si; por isso não foi escolhida uma identidade, nem se atribuíram família, status global ou descrição específica ao pedido. A mudança histórica de Saltator atricollis para Saltatricula atricollis é uma questão de classificação/genérico para essa segunda espécie, não evidência de que ela seja Saltator fuliginosus.",
+        "O IUCN Least Concern de 2018 verificado aplica-se somente a Saltator fuliginosus e não pode ser atribuído ao nome solicitado sem resolver a ambiguidade.",
+        "Nenhuma fonte confiável consultada publicou envergadura em centímetros para uma identificação inequívoca; wingspan_cm permanece null. Comprimento corporal ou comprimento da asa não foi tratado como envergadura.",
+        "Não foi encontrada fotografia com licença explícita de reutilização e crédito identificável aplicável. Fotos do WikiAves não foram propostas nem copiadas; autorização do titular será necessária antes de usar qualquer fotografia."
+      ]
+    }
+  ]
+}
